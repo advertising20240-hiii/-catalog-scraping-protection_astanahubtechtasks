@@ -12,7 +12,7 @@
 cd prototype
 pip install -r requirements.txt
 python -m shieldsim.run --out runs/latest      # полный прогон: около 20-35 с (зависит от машины; цель < 2 мин)
-python -m pytest tests -q                      # 93 тестов, 30-60 с
+python -m pytest tests -q                      # 93 теста, 30-60 с
 python -m shieldsim.run --out runs/quick --quick   # уменьшенный прогон (как в тестах)
 ```
 
@@ -94,7 +94,7 @@ python -m shieldsim.run --out runs/quick --quick   # уменьшенный пр
 ```
 shieldsim/  config.py  model.py  catalog.py  agents.py  engine.py  signals.py  costmodel.py
             metrics.py  latency.py  sim.py  experiments.py  report.py  run.py
-tests/       93 тестов
+tests/       93 теста
 runs/latest metrics.json  report.md  *.png   (результат последнего прогона)
 ```
 
